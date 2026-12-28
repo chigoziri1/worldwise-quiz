@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<title>World Capitals Quiz — Home</title>
+</head>
+<body>
+	<main class="home-card">
+		<h1 class="home-title">World Capitals Quiz</h1>
+		<p class="home-subtitle">7 questions per round, 4 choices, 10 seconds per question.</p>
+
+		<div class="stat home-rank">
+			<span class="stat-label">Global Rank</span>
+			<div class="rank-value-row">
+				<strong id="global-rank">1200</strong>
+				<span id="rank-tier" class="rank-badge rank-beginner">Beginner</span>
+				<span id="rank-note" class="rank-note" hidden></span>
+			</div>
+		</div>
+
+		<ul class="rules">
+			<li><strong>+5 pts</strong> for each correct answer</li>
+			<li><strong>-5 pts</strong> for a wrong answer or running out of time</li>
+			<li><strong>-10 pts</strong> if you exit the quiz early</li>
+		</ul>
+
+		<div class="quiz-sections">
+			<section class="quiz-section" aria-labelledby="capitals-quiz-title">
+				<h2 id="capitals-quiz-title" class="quiz-section-title">Capitals Quiz</h2>
+				<p class="quiz-section-desc">Name the capital city of each country.</p>
+				<a href="quiz.html?mode=capitals" class="start-btn">Start Capitals Quiz</a>
+			</section>
+
+			<section class="quiz-section" aria-labelledby="region-quiz-title">
+				<h2 id="region-quiz-title" class="quiz-section-title">Region Quiz</h2>
+				<p class="quiz-section-desc">Pick the region a country's capital is located in.</p>
+				<a href="quiz.html?mode=region" class="start-btn start-btn-region">Start Region Quiz</a>
+			</section>
+
+			<section class="quiz-section" aria-labelledby="flags-quiz-title">
+				<h2 id="flags-quiz-title" class="quiz-section-title">Flags Quiz</h2>
+				<p class="quiz-section-desc">Identify each official country from its national flag.</p>
+				<a href="quiz.html?mode=flags" class="start-btn start-btn-flags">Start Flags Quiz</a>
+			</section>
+
+			<section class="quiz-section" aria-labelledby="animals-quiz-title">
+				<h2 id="animals-quiz-title" class="quiz-section-title">Animals Quiz</h2>
+				<p class="quiz-section-desc">Identify a mix of familiar and rare animals from their photo.</p>
+				<a href="quiz.html?mode=animals" class="start-btn start-btn-animals">Start Animals Quiz</a>
+			</section>
+		</div>
+	</main>
+	<script src="rank.js"></script>
+	<script src="home.js"></script>
+</body>
+</html>

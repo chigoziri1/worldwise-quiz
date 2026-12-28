@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>World Capitals Quiz</title>
+  </head>
+  <body>
+    <header class="result-panel quiz-header">
+      <div class="stat">
+        <span class="stat-label">Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Global Rank</span>
+        <div class="rank-value-row">
+          <strong id="global-rank">1200</strong>
+          <span id="rank-tier" class="rank-badge rank-beginner">Beginner</span>
+          <span id="rank-note" class="rank-note" hidden></span>
+        </div>
+      </div>
+      <button type="button" id="exit-btn" class="exit-btn">Exit (-10 pts)</button>
+    </header>
+
+    <span class="error"></span>
+    <div class="quiz-mode" id="quiz-mode">Capitals Quiz</div>
+    <div class="quiz-meta">
+      <div class="timer">Time left: <strong id="timer">10</strong>s</div>
+      <div class="progress" id="progress">Question 1 / 7</div>
+    </div>
+    <div class="question"></div>
+    <div class="options"></div>
+    <input type="text" placeholder="Type your answer..." />
+    <button type="button" id="enter-btn">Enter</button>
+    <p></p>
+
+    <div
+      id="exit-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="exit-modal-title"
+      aria-describedby="exit-modal-desc"
+      hidden
+    >
+      <div class="modal">
+        <h2 id="exit-modal-title" class="modal-title">Exit the quiz?</h2>
+        <p id="exit-modal-desc" class="modal-message">
+          Leaving now will cost <strong>10 points</strong>.
+        </p>
+        <div class="modal-actions">
+          <button
+            type="button"
+            id="cancel-exit-btn"
+            class="modal-btn modal-btn-cancel"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            id="confirm-exit-btn"
+            class="modal-btn modal-btn-danger"
+          >
+            Exit (-10 pts)
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="summary-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="summary-modal-title"
+      aria-describedby="summary-modal-desc"
+      hidden
+    >
+      <div class="modal">
+        <h2 id="summary-modal-title" class="modal-title">Round Complete!</h2>
+        <p id="summary-modal-desc" class="modal-message">
+          You finished all 7 questions.
+        </p>
+        <div class="summary-stats">
+          <div class="stat">
+            <span class="stat-label">Round Score</span>
+            <strong id="summary-score">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Global Rank</span>
+            <div class="rank-value-row">
+              <strong id="summary-rank">1200</strong>
+              <span id="summary-tier" class="rank-badge rank-beginner">Beginner</span>
+              <span id="summary-note" class="rank-note" hidden></span>
+            </div>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <a
+            href="index.html"
+            id="summary-home-btn"
+            class="modal-btn modal-btn-primary"
+          >
+            Back to Home
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="animals.js"></script>
+    <script src="rank.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
